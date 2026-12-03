@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Govern Copilot Agents with Confidence | Centric Consulting</title>
+<style>
+:root{--ink:#1d1a2b;--muted:#4a4760;--purple:#2e1a5c;--purple2:#3d2a73;--gold:#f5b21b;--blue:#1f5f8b;--sky:#2f86c3;--paper:#ffffff;--tint:#f3f1f8;--line:#ddd8ea}
+@media (prefers-color-scheme: dark){:root{--paper:#ffffff}}
+@page{size:Letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#e9e7ef}
+body{font-family:"Segoe UI",Calibri,Arial,sans-serif;color:var(--ink);font-size:9.6pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:8.5in;height:11in;margin:24px auto;background:var(--paper);position:relative;overflow:hidden;box-shadow:0 6px 30px rgba(0,0,0,.15);display:flex;flex-direction:column}
+@media print{html,body{background:#fff}.page{margin:0;box-shadow:none}}
+/* hero */
+.hero{background:var(--purple);color:#fff;padding:.34in .5in .3in;position:relative}
+.hero::after{content:"";position:absolute;inset-inline:0;bottom:0;height:5px;background:var(--gold)}
+.brand{display:flex;justify-content:space-between;align-items:center;margin-bottom:.2in}
+.logo{font-weight:800;letter-spacing:.06em;font-size:14pt;color:#fff}
+.logo b{color:var(--gold);font-weight:800}
+.kicker{font-size:8pt;letter-spacing:.14em;text-transform:uppercase;color:#cfc6e8}
+h1{font-size:28pt;line-height:1.05;font-weight:700;margin-bottom:.09in}
+h1 span{color:var(--gold)}
+.lede{font-size:11pt;color:#e6e0f5;max-width:6.4in}
+/* body */
+.body{padding:.22in .5in 0;flex:1;display:flex;flex-direction:column;gap:.16in}
+h2{font-size:12.5pt;color:var(--purple);font-weight:700;margin-bottom:.07in;display:flex;align-items:center;gap:8px}
+h2::before{content:"";width:5px;height:15px;background:var(--gold);border-radius:2px}
+.two{display:grid;grid-template-columns:1.05fr 1fr;gap:.24in}
+p{color:var(--muted)}
+.risks{display:flex;flex-wrap:wrap;gap:5px;margin-top:.08in}
+.risk{background:var(--tint);border:1px solid var(--line);color:var(--purple);border-radius:20px;padding:2px 9px;font-size:8.2pt;font-weight:600}
+.layers{display:grid;gap:6px}
+.layer{border-radius:6px;padding:7px 10px}
+.layer.cs{background:var(--purple);color:#fff}
+.layer.pp{background:var(--tint);border:1px solid var(--line)}
+.layer h3{font-size:9.6pt;margin-bottom:2px}
+.layer.cs h3{color:var(--gold)}
+.layer.pp h3{color:var(--blue)}
+.layer p{font-size:8.4pt}
+.layer.cs p{color:#e6e0f5}
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.card{border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.card .hd{padding:6px 9px;color:#fff;font-weight:700;font-size:9pt;display:flex;gap:7px;align-items:center}
+.card .num{background:var(--gold);color:var(--purple);border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:8.5pt;flex:none}
+.c1 .hd,.c4 .hd{background:var(--purple2)}.c2 .hd,.c5 .hd{background:var(--blue)}.c3 .hd,.c6 .hd{background:var(--sky)}
+.card .bd{padding:6px 9px 7px;font-size:8.3pt;color:var(--muted);flex:1;display:flex;flex-direction:column;gap:4px}
+.doc{margin-top:auto;font-size:8pt;font-weight:700;color:var(--purple)}
+.doc::before{content:"Deliverable: ";color:var(--muted);font-weight:600}
+.config{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.config div{background:var(--tint);border-inline-start:4px solid var(--gold);padding:6px 10px;font-size:8.4pt;border-radius:4px}
+.config b{color:var(--purple)}
+/* journey */
+.journey{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;position:relative}
+.stage{background:var(--purple);color:#fff;border-radius:6px;padding:8px 10px 9px;border-top:5px solid var(--gold);position:relative}
+.stage .n{font-size:17pt;font-weight:800;color:var(--gold);line-height:1}
+.stage h3{font-size:10.5pt;margin-top:2px}
+.stage .sub{font-size:7.8pt;font-weight:700;color:#cfc6e8;margin-bottom:4px}
+.stage p{font-size:7.9pt;color:#e6e0f5;line-height:1.32}
+.stage.focus{box-shadow:0 0 0 2px var(--gold)}
+.tag{position:absolute;top:7px;inset-inline-end:8px;background:var(--gold);color:var(--purple);font-size:6.6pt;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:1px 5px;border-radius:3px}
+.note{font-size:8.2pt;color:var(--muted);margin-bottom:6px}
+/* cta */
+.cta{margin-top:auto;background:linear-gradient(90deg,var(--purple),var(--purple2));color:#fff;padding:.2in .5in;display:flex;justify-content:space-between;align-items:center;gap:.3in;border-top:5px solid var(--gold)}
+.cta h3{font-size:13pt;color:var(--gold)}
+.cta p{color:#e6e0f5;font-size:9pt}
+.contact{text-align:end;font-size:9pt;color:#fff;white-space:nowrap}
+.contact b{display:block;font-size:10pt}
+.contact a{color:var(--gold);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <div class="brand"><div class="logo"><b>((</b>CENTRIC<b>))</b></div><div class="kicker">Microsoft Copilot Services &middot; Agent Governance</div></div>
+    <h1>Govern Copilot agents <span>with confidence</span></h1>
+    <p class="lede">The policies, controls and operating model to scale Microsoft Copilot and Copilot Studio agents safely, built on the Power Platform foundation you already have.</p>
+  </header>
+
+  <main class="body">
+    <section class="two">
+      <div>
+        <h2>The challenge</h2>
+        <p>Copilot Studio, Agent Builder, SharePoint and Foundry put agent creation in every maker's hands. Without guardrails, agent sprawl outpaces oversight.</p>
+        <div class="risks">
+          <span class="risk">Shadow agents</span><span class="risk">No identified owner</span><span class="risk">Over-permissioned agents</span><span class="risk">Uncontrolled sharing</span><span class="risk">Autonomous actions</span><span class="risk">Runaway AI consumption</span><span class="risk">Stale agents still operating</span><span class="risk">No audit of knowledge used</span>
+        </div>
+      </div>
+      <div>
+        <h2>Our approach</h2>
+        <div class="layers">
+          <div class="layer cs"><h3>Copilot Studio governance</h3><p>Governs the platform, the AI behavior and the business outcomes of autonomous systems: who can create, use and share agents, what they can access and do, what autonomy is allowed, and when they are retired.</p></div>
+          <div class="layer pp"><h3>Power Platform governance &amp; CoE foundation</h3><p>Environments, ALM, DLP, connectors, security groups and maker permissions. We build on it rather than replace it.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>What we deliver: six governance sessions, six ready-to-use documents</h2>
+      <div class="grid">
+        <div class="card c1"><div class="hd"><span class="num">1</span>Strategy &amp; operating model</div><div class="bd">Current-state assessment, citizen development strategy, federated vs. centralized administration, governance board, roles and zones model.<span class="doc">Power Platform Governance Charter</span></div></div>
+        <div class="card c2"><div class="hd"><span class="num">2</span>Environment &amp; maker governance</div><div class="bd">Who builds and where: environment strategy, development patterns, personal and managed environments, security groups and roles.<span class="doc">Future-State Environment Architecture</span></div></div>
+        <div class="card c3"><div class="hd"><span class="num">3</span>Data governance &amp; security</div><div class="bd">Connector strategy, DLP, Dataverse governance, external AI models and authentication patterns.<span class="doc">Enterprise Agent Governance Framework</span></div></div>
+        <div class="card c4"><div class="hd"><span class="num">4</span>Application lifecycle management</div><div class="bd">Solutions strategy, pipelines, source control, versioning and release approval.<span class="doc">ALM Standard (Dev &rarr; Test &rarr; Prod)</span></div></div>
+        <div class="card c5"><div class="hd"><span class="num">5</span>Inventory, monitoring &amp; cost</div><div class="bd">CoE inventory of environments, apps, flows and agents, capacity planning, license management and chargeback.<span class="doc">Governance Dashboard Strategy</span></div></div>
+        <div class="card c6"><div class="hd"><span class="num">6</span>Adoption, support &amp; operations</div><div class="bd">Maker onboarding, champions program, training, support model, exception process and quarterly reviews.<span class="doc">Power Platform CoE Operating Model</span></div></div>
+      </div>
+      <div class="config">
+        <div><b>Configure the controls.</b> Policies, admin settings, security controls, environment strategy and lifecycle processes across Copilot, Copilot Studio and the Power Platform CoE.</div>
+        <div><b>Consolidate and present.</b> All agent governance documentation brought together and presented to your stakeholders.</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Enterprise AI Adoption Maturity Journey</h2>
+      <p class="note">Our end-to-end adoption plan helps organizations govern, deploy and operationalize AI with confidence. Agent governance starts in Activate and becomes business as usual in Build &amp; Extend.</p>
+      <div class="journey">
+        <div class="stage"><div class="n">1</div><h3>Readiness</h3><div class="sub">Establish the foundation</div><p>Tenant posture, data governance and unification, data security, licensing, user enablement and alignment, high-value scenarios.</p></div>
+        <div class="stage focus"><span class="tag">Governance</span><div class="n">2</div><h3>Activate</h3><div class="sub">Prove practical value</div><p>High-value scenarios; deploy agent governance, identity and lifecycle; surface shadow agents; training, pilot controls, success metrics, office hours.</p></div>
+        <div class="stage focus"><span class="tag">Governance</span><div class="n">3</div><h3>Build &amp; Extend</h3><div class="sub">Standardize and transform</div><p>Govern the agent footprint with role- and function-specific agents; integrate data and connectors; pro-code agents; cost tracking and compliance reporting.</p></div>
+        <div class="stage"><div class="n">4</div><h3>Adopt &amp; Scale</h3><div class="sub">Sustain enterprise value</div><p>Enterprise-wide agent rollout with a Center of Excellence, standardized deployment patterns and continuous governance maturity.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cta">
+    <div><h3>Ready to scale agents safely?</h3><p>Let's assess where you are on the journey and build the governance to get you to the next stage.</p></div>
+    <div class="contact"><b>Karina Myers</b>National Service Offering Lead, Microsoft Cloud Platforms<br><a href="mailto:karina.myers@centricconsulting.com">karina.myers@centricconsulting.com</a></div>
+  </footer>
+</div>
+</body>
+</html>
